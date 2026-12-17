@@ -8,6 +8,7 @@ Image.gz
 Image.lz4
 System.map
 abi_gki_aarch64_pixel
+bste_test_package.tar.gz
 cleaned-ddk-uapi-headers.tar.gz
 ddk-uapi-headers.tar.gz
 dtb.img
@@ -19,6 +20,7 @@ kernel_aarch64_Module.symvers
 kernel_aarch64_modules
 kernel_kmi_symbol_list_violations_checked
 kernel_modules
+kernel_sbom.spdx.json
 kunit_tests.zip
 modules.builtin
 modules.builtin.modinfo

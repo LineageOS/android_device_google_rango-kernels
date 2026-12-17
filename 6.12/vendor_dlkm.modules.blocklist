@@ -1,0 +1,15 @@
+blocklist gs_panel_common_test
+blocklist drm_g2d
+blocklist sscoredump_sample_test
+blocklist sscoredump_test
+blocklist iommu_map_benchmark
+blocklist irq_gia_google_test
+blocklist google_gem_test
+blocklist goog_mba_ebu_iface
+blocklist ebu_google
+blocklist trusty_test
+blocklist cs40l26_i2c
+blocklist fst2
+blocklist syna_touch
+blocklist bcmdhd4383
+blocklist bcmdhd4390
